@@ -1,0 +1,18 @@
+Kore
+Copyright 2026 Korai
+
+This product is a fork of the NInfer project and includes software developed
+by Neroued and contributors:
+
+    NInfer — https://github.com/Neroued/ninfer
+    Copyright the NInfer authors.
+    Licensed under the Apache License, Version 2.0.
+
+Modifications made by Korai are Copyright 2026 Korai and are likewise licensed
+under the Apache License, Version 2.0 (see LICENSE). Source files changed by
+Korai carry a notice to that effect, as required by section 4(b) of the License.
+
+"NInfer" is the name of the upstream project and is used in this repository only
+to identify that origin. This fork is named "Kore"; it does not claim the
+"NInfer" name, marks, or any endorsement by the upstream authors (the Apache
+License, Version 2.0, does not grant trademark rights — see section 6).

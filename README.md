@@ -1,3 +1,5 @@
+> **Archived.** Korai no longer uses Kore, and this repository is no longer updated. See [korai.one](https://korai.one/en).
+
 # Kore — binary releases
 
 Pre-built binaries of **Kore**, the inference engine used by the [Korai](https://korai.one) peer-to-peer inference network.
